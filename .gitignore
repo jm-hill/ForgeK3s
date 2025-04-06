@@ -1,0 +1,62 @@
+# === Kubernetes ===
+*.kubeconfig
+*.yaml.bak
+*.log
+*.tmp
+.kube/
+.secrets/
+.helm/
+
+# === Helm & Helmfile ===
+.chart/
+.release/
+.values/
+helmfile.lock
+
+# === Ansible ===
+*.retry
+inventory/*.ini
+host_vars/
+group_vars/
+ansible.cfg
+.vagrant/
+.ansible/
+
+# === Python / Jupyter (experimental) ===
+*.pyc
+__pycache__/
+.ipynb_checkpoints/
+*.ipynb~backup
+
+# === Node / npm (Cloudflare Workers etc.) ===
+node_modules/
+npm-debug.log
+package-lock.json
+
+# === System Files ===
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.env
+.env.*
+*.swp
+*.bak
+*.orig
+
+# === Docs / Generated ===
+docs/_build/
+site/
+*.md.bak
+
+# === Backups / Secrets ===
+*.bak
+*.old
+*.secret
+*.key
+*.pem
+
+# === Terraform / State (if used later) ===
+*.tfstate
+*.tfstate.*
+.terraform/
