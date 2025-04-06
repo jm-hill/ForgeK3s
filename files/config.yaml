@@ -1,0 +1,10 @@
+write-kubeconfig-mode: "0644"
+disable:
+  - servicelb
+  - local-storage
+  - cloud-controller
+tls-san:
+  - "keystone.mytech.nexus"
+kube-apiserver-arg:
+  - "default-not-ready-toleration-seconds=10"
+  - "default-unreachable-toleration-seconds=10"
