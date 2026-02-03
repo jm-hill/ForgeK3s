@@ -1,3 +1,19 @@
+## Project Status
+
+⚠️ **Active Development / Learning Project**
+
+ForgeK3s is a personal learning project and homelab experiment. While the vision is ambitious, this is very much a work in progress built by someone learning Kubernetes through hands-on experimentation. 
+
+**What Works:** K3s deployment, basic ingress, some monitoring stack components
+**What's Experimental:** Everything else
+**What's Learned:** A healthy respect for the complexity of distributed systems
+
+This project represents years of homelab tinkering, practical problem-solving, and the gradual realization that sometimes Docker Swarm is actually fine.
+
+Contributions, suggestions, and fellow Kubernetes sufferers welcome.
+
+---
+
 # ForgeK3s
 
 **ForgeK3s** is a custom hardened Kubernetes distribution built on top of K3s, inspired by the architecture and design goals of MetalK8s — but without the enterprise complexity. It aims to provide a powerful, secure, and modular infrastructure specifically built for homelabbers and hobbyists. Designed for people running VM-hosted nodes, single-board computers (SBCs), and other low-power hardware, ForgeK3s is engineered to run well on modest setups while thriving on more capable hardware.
