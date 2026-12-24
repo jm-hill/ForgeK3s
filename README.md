@@ -87,7 +87,7 @@ Jason Hill ([jasondenson](https://github.com/jasondenson))
 ---
 
 ## ⚙️ License
-MIT. Use, hack, deploy, and break stuff responsibly.
+Apache License 2.0. See [LICENSE](LICENSE). ForgeK3s includes files from [K3s](https://github.com/k3s-io/k3s), which is also licensed under Apache 2.0.
 
 ---
 
